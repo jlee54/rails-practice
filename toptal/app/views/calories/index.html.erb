@@ -1,0 +1,23 @@
+
+
+<h1>favorite dishes that are under 1000 calories</h1>
+<% @under_1000_calories.each do |meal| %>
+	<h5><%= meal[:name] %> </h5>
+	<ul>
+		<li>Date consumed - <%= meal[:date_consumed] %> </li>
+		<li>Calories - <%= meal[:calories] %> </li>
+	</ul>
+<% end %>
+
+<h1>daily calorie consumption went over 2500 calories</h1>
+<% @over_2500_calories.each do |dates| %>
+	<h5><%= dates[0] %> </h5>
+	<ul>
+		<li>Calories - <%= dates[1] %> </li>
+	</ul>
+<% end %>
+
+<h1>meal types with the highest proteins, carbs and fats total</h1>
+<% @highest_macros.each do |meal| %>
+	<h5><%= meal[0] %> - <%= meal[1]%> </h5>
+<% end %>
